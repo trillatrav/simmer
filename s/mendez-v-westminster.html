@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>A federal judge ruled for the Mendez family, whose kids had been shipped off to a separate &#39;Mexican school&#39; in California.</title>
+<meta name="description" content="February 18, 1946. Read the story and find your next step.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#ff6a4d">
+<meta property="og:site_name" content="Simmer"><meta property="og:type" content="website"><meta property="og:url" content="https://simmeronthat.com/s/mendez-v-westminster.html">
+<meta property="og:title" content="A federal judge ruled for the Mendez family, whose kids had been shipped off to a separate &#39;Mexican school&#39; in California."><meta property="og:description" content="February 18, 1946. Read the story and find your next step.">
+<meta property="og:image" content="https://simmeronthat.com/img/simmer.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="Simmer&#39;s coral ripples">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../img/icon.png"><link rel="apple-touch-icon" href="../img/icon.png">
+<link rel="stylesheet" href="../site.css">
+</head>
+<body>
+<nav class="top"><a class="brand" href="../index.html">simmer</a><a href="../stories.html">Stories</a></nav>
+<main><div class="art"><svg viewBox="0 0 390 300" preserveAspectRatio="xMidYMax slice" role="img" aria-label="Growing ripples"><circle cx="195" cy="18" r="272" fill="#ff7d62"/><circle cx="195" cy="76" r="214" fill="#ff9478"/><circle cx="195" cy="130" r="160" fill="#ffc2ae"/><circle cx="195" cy="180" r="110" fill="#ffe6dc"/></svg><div class="year">1946</div></div>
+<article class="narrow"><p class="friend" id="friend" hidden>A friend wants to do this with you:<strong></strong></p>
+<div><h1>February 18, 1946</h1><p class="text">A federal judge ruled for the Mendez family, whose kids had been shipped off to a separate &#39;Mexican school&#39; in California. It landed eight years before Brown v. Board, and a lawyer named Thurgood Marshall filed a brief on the appeal. Consider it a practice round.</p></div>
+<section class="move"><h2>What you can do</h2><ul class="ideas"><li>Ask a local teacher what their classroom actually needs. Then cover one item on the list.<br><a href="https://www.donorschoose.org">Help a classroom</a></li><li>Sign up to read with kids at your library or a local school. One hour, many tiny fans.<br><a href="https://www.idealist.org/en/volunteer?q=tutor">Find volunteer gigs</a></li><li>Volunteer an hour helping someone practice English or prep for a citizenship test. Libraries often need tutors.<br><a href="https://www.idealist.org/en/volunteer?q=ESL%20tutor">Find a tutoring gig</a></li></ul></section>
+<section class="src"><h2>Check our facts</h2><div><a href="https://en.wikipedia.org/wiki/Mendez_v._Westminster">Wikipedia</a><a href="https://www.si.edu/search?edan_q=Mendez%20v.%20Westminster">Smithsonian</a><a href="https://www.loc.gov/search/?q=Mendez%20v.%20Westminster">Library of Congress</a></div></section>
+<button type="button" id="share">Share this story</button>
+<section class="get"><h2>Get stories like this</h2><p>Simmer sends you a true story and one next step, at your pace. Coming soon, starting with iPhone.</p><div class="stores"><a class="btn dark" href="https://www.sellmoregood.com/contact">Ask for early access</a></div></section></article></main>
+<footer><div class="wrap"><b>Simmer on that.</b><span><a href="../support.html">Help</a><a href="../privacy.html">Privacy</a><a href="https://www.sellmoregood.com/contact">Contact</a></span></div></footer>
+<script>
+document.querySelectorAll("[data-copy]").forEach((b) => b.addEventListener("click", async () => {
+  try { await navigator.clipboard.writeText(b.previousElementSibling.lastElementChild.textContent); b.textContent = "Copied"; } catch (e) { b.textContent = "Press and hold the text to copy"; }
+}));
+const pick = (h) => { document.querySelectorAll("[data-h]").forEach((b) => b.setAttribute("aria-pressed", b.dataset.h === h)); document.querySelectorAll("[data-p]").forEach((p) => (p.hidden = p.dataset.p !== h)); };
+document.querySelectorAll("[data-h]").forEach((b) => b.addEventListener("click", () => pick(b.dataset.h)));
+const step = new URLSearchParams(location.search).get("step"), panel = /^[012]$/.test(step || "") && document.querySelector('[data-p="' + step + '"]');
+if (panel) { pick(step); const f = document.getElementById("friend"); f.querySelector("strong").textContent = panel.querySelector("h3").textContent; f.hidden = false; }
+document.getElementById("share").addEventListener("click", async (e) => {
+  const b = e.currentTarget, url = location.href.split("?")[0], text = document.querySelector("h1").textContent;
+  try { if (navigator.share) await navigator.share({ text, url }); else { await navigator.clipboard.writeText(text + " " + url); b.textContent = "Link copied"; } } catch (err) { /* closed */ }
+});
+</script>
+</body>
+</html>
