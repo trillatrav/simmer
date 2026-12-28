@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Every country in the UN agreed to fix the ozone layer, and it&#39;s working</title>
+<meta name="description" content="The Montreal Protocol was signed on September 16, 1987, to phase out the chemicals eating the ozone layer. Read the story and find your next step.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#ff6a4d">
+<meta property="og:site_name" content="Simmer"><meta property="og:type" content="website"><meta property="og:url" content="https://simmeronthat.com/s/ozone.html">
+<meta property="og:title" content="Every country in the UN agreed to fix the ozone layer, and it&#39;s working"><meta property="og:description" content="The Montreal Protocol was signed on September 16, 1987, to phase out the chemicals eating the ozone layer. Read the story and find your next step.">
+<meta property="og:image" content="https://simmeronthat.com/img/simmer.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="Simmer&#39;s coral ripples">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../img/icon.png"><link rel="apple-touch-icon" href="../img/icon.png">
+<link rel="stylesheet" href="../site.css">
+</head>
+<body>
+<nav class="top"><a class="brand" href="../index.html">simmer</a><a href="../stories.html">Stories</a></nav>
+<main><div class="art"><svg viewBox="0 0 390 300" preserveAspectRatio="xMidYMax slice" role="img" aria-label="Growing ripples"><circle cx="195" cy="18" r="272" fill="#ff7d62"/><circle cx="195" cy="76" r="214" fill="#ff9478"/><circle cx="195" cy="130" r="160" fill="#ffc2ae"/><circle cx="195" cy="180" r="110" fill="#ffe6dc"/></svg><div class="year">1987</div></div>
+<article class="narrow"><p class="friend" id="friend" hidden>A friend wants to do this with you:<strong></strong></p>
+<div><p class="date">September 16, 1987</p><h1>Every country in the UN agreed to fix the ozone layer, and it&#39;s working</h1><p class="text">The Montreal Protocol was signed on September 16, 1987, to phase out the chemicals eating the ozone layer. It became the first UN treaty every member country ratified. Scientists expect the ozone over most of the world to recover by about 2040.</p></div>
+<section class="move"><h2>Your move</h2><div class="seg" role="group" aria-label="How much time you have"><button type="button" data-h="0" aria-pressed="false">Warm</button><button type="button" data-h="1" aria-pressed="true">Simmer</button><button type="button" data-h="2" aria-pressed="false">Boil</button></div>
+<div class="pick" data-p="0" hidden><h3>Tell someone this good news today</h3><p>A few minutes. People act more when they know it can work.</p><div class="say"><p><b>What to say</b><span>Some good news: the ozone layer is healing, because every country agreed to fix it.</span></p><button type="button" data-copy>Copy message</button></div></div>
+<div class="pick" data-p="1"><h3>Find out where to recycle an old fridge or air conditioner safely</h3><p>One evening. Old ones can leak the gases this treaty is about.</p><a class="find" href="https://www.google.com/search?q=recycle+refrigerator+or+air+conditioner+near+me">Find a drop-off</a></div>
+<div class="pick" data-p="2" hidden><h3>Ask your workplace or school to pick one wasteful thing to stop using</h3><p>A few weeks. The treaty named what to stop using. Be that specific.</p><div class="say"><p><b>What to say</b><span>Could we stop using [one thing] this year? I&#39;ll help find a replacement.</span></p><button type="button" data-copy>Copy message</button></div></div></section>
+<section class="src"><h2>Check our facts</h2><div><a href="https://en.wikipedia.org/wiki/Montreal_Protocol">Wikipedia</a><a href="https://ozone.unep.org/treaties/montreal-protocol">UN Environment Programme</a><a href="https://www.si.edu/search?edan_q=Montreal%20Protocol%20ozone">Smithsonian</a><a href="https://www.loc.gov/search/?q=Montreal%20Protocol%20ozone">Library of Congress</a></div></section>
+<button type="button" id="share">Share this story</button>
+<section class="get"><h2>Get stories like this</h2><p>Simmer sends you a true story and one next step, at your pace. Coming soon, starting with iPhone.</p><div class="stores"><a class="btn dark" href="https://www.sellmoregood.com/contact">Ask for early access</a></div></section></article></main>
+<footer><div class="wrap"><b>Simmer on that.</b><span><a href="../support.html">Help</a><a href="../privacy.html">Privacy</a><a href="https://www.sellmoregood.com/contact">Contact</a></span></div></footer>
+<script>
+document.querySelectorAll("[data-copy]").forEach((b) => b.addEventListener("click", async () => {
+  try { await navigator.clipboard.writeText(b.previousElementSibling.lastElementChild.textContent); b.textContent = "Copied"; } catch (e) { b.textContent = "Press and hold the text to copy"; }
+}));
+const pick = (h) => { document.querySelectorAll("[data-h]").forEach((b) => b.setAttribute("aria-pressed", b.dataset.h === h)); document.querySelectorAll("[data-p]").forEach((p) => (p.hidden = p.dataset.p !== h)); };
+document.querySelectorAll("[data-h]").forEach((b) => b.addEventListener("click", () => pick(b.dataset.h)));
+const step = new URLSearchParams(location.search).get("step"), panel = /^[012]$/.test(step || "") && document.querySelector('[data-p="' + step + '"]');
+if (panel) { pick(step); const f = document.getElementById("friend"); f.querySelector("strong").textContent = panel.querySelector("h3").textContent; f.hidden = false; }
+document.getElementById("share").addEventListener("click", async (e) => {
+  const b = e.currentTarget, url = location.href.split("?")[0], text = document.querySelector("h1").textContent;
+  try { if (navigator.share) await navigator.share({ text, url }); else { await navigator.clipboard.writeText(text + " " + url); b.textContent = "Link copied"; } } catch (err) { /* closed */ }
+});
+</script>
+</body>
+</html>
