@@ -61,7 +61,7 @@ article h1 { font-size:clamp(35px,6vw,50px); margin-bottom:14px; } article h2 { 
 .move { display:grid; gap:16px; } .seg { display:grid; grid-template-columns:repeat(3,1fr); gap:4px; background:linear-gradient(90deg,#ffe6dc,#ffb29c 40%,#ff6a4d 78%,#f04e30); border-radius:28px; padding:4px; }
 .seg button { padding:0; min-height:46px; background:transparent; } .seg [aria-pressed=true] { background:var(--plum); color:#fff; }
 .pick h3 { font-size:23px; margin-bottom:6px; } .find { display:flex; align-items:center; justify-content:center; min-height:50px; margin-top:16px; border:2px solid var(--plum); border-radius:26px; font-weight:700; text-decoration:none; }
-.say { margin-top:16px; padding:18px 18px 8px; border-radius:18px; background:var(--blush); } .say b { display:block; margin-bottom:4px; } .say button { min-height:44px; padding:0; background:none; text-decoration:underline; }
+.find + .find { margin-top:10px; } .say { margin-top:16px; padding:18px 18px 8px; border-radius:18px; background:var(--blush); } .say b { display:block; margin-bottom:4px; } .say button { min-height:44px; padding:0; background:none; text-decoration:underline; }
 .ideas { list-style:none; } .ideas li { padding:0; } .ideas li::before { content:none; } .ideas { margin:0; padding:0; display:grid; gap:14px; } .ideas a { font-weight:700; display:inline-block; line-height:44px; }
 .src { border-top:2px solid var(--blush); padding-top:22px; } .src div { display:flex; flex-wrap:wrap; column-gap:22px; } .src a { font-weight:700; line-height:44px; }
 .get { background:var(--blush); border-radius:22px; padding:24px; display:grid; gap:14px; } .last { display:grid; gap:16px; } .last h2 { margin:0; }
